@@ -1,0 +1,35 @@
+{
+  "version": "3.7-1.4.0.49581",
+  "files": [
+    {
+      "path": "vk_swiftshader.dll",
+      "url": "vk_swiftshader.dll",
+      "sha256": "a4ce519d6331884a8008a58b2f785a72bc9d8250654f701618bcaeae8b3c16cd",
+      "bytes": 563712
+    },
+    {
+      "path": "TarkovLauncherBypass.dll",
+      "url": "TarkovLauncherBypass.dll",
+      "sha256": "37dbdc48b7042912eb2e4d4d8cb67807a9e872bdcd9ae426e107b988f36f0a49",
+      "bytes": 788480
+    },
+    {
+      "path": "TarkovAddons.dll",
+      "url": "TarkovAddons.dll",
+      "sha256": "177095a35d4ad1357946cef4349c9c7143513eda1d38cc4defa470aad22f5372",
+      "bytes": 10722304
+    },
+    {
+      "path": "ta/launcher.cfg",
+      "url": "launcher.cfg",
+      "sha256": "c0f257e800b1cebb8d947472f419bb8d5796b47ed8ee9166c8c266d8e860fc11",
+      "bytes": 96
+    },
+    {
+      "path": "ta/compatibility/profiles/1.4.0.49581/manifest.json",
+      "url": "profile-1.4.0.49581.json",
+      "sha256": "fd98e93df3170bad0a67f33dfcd867e1bb48d2fdb33065e66cfb696fcdf127eb",
+      "bytes": 44922
+    }
+  ]
+}
