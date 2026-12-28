@@ -10,6 +10,11 @@
   ],
   "updates": [
     {
+      "title": "Фикс Class::Init",
+      "date": "28.12",
+      "text": "Убран вылет при регистрации\nкласса (битый parent в\nClass::Init)."
+    },
+    {
       "title": "Фикс вылета",
       "date": "27.12",
       "text": "Убран вылет при входе в рейд\n(поиск игры в LocalGameCreate)."
